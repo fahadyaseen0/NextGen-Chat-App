@@ -15,11 +15,12 @@
     "web-vitals": "^0.2.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "postinstall": "patch-package",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "preinstall": "node dist/setup.js"
   },
   "eslintConfig": {
     "extends": [
